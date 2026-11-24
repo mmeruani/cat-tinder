@@ -43,3 +43,14 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# Local API configuration and signing secrets
+config.json
+.env
+.env.*
+*.jks
+*.keystore
+key.properties
+
+# Keep the safe configuration template in version control
+!config.example.json
